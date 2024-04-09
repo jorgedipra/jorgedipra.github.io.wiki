@@ -1,1 +1,81 @@
-Welcome to the jorgedipra.github.io wiki!
+## Bienvenido a la Wiki de code-jorgedipra
+
+Este repositorio contiene el código de la página personal de Jorge Díaz Prado.
+### Repositorio: [https://github.com/jorgedipra/code-jorgedipra](https://github.com/jorgedipra/code-jorgedipra)
+
+### Estadísticas del Repositorio
+
+- **Lenguajes Utilizados:**
+  - JavaScript: 91.6%
+  - HTML: 5.9%
+  - Otros: 2.5%
+
+### Uso del Proyecto
+
+Este proyecto utiliza Vue.js y está configurado con las siguientes dependencias y scripts:
+
+```json
+{
+  "name": "jorgedipra",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vue-cli-service serve",
+    "prod": "vue-cli-service build",
+    "lint": "vue-cli-service lint"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome": "^1.1.8",
+    "@fortawesome/fontawesome-free": "^6.5.1",
+    "@ntohq/buefy-next": "^0.1.2",
+    "@popperjs/core": "^2.11.8",
+    "@vue/compiler-sfc": "^3.4.21",
+    "bootstrap": "^5.3.3",
+    "bootstrap-vue": "^2.23.1",
+    "buefy": "^0.9.28",
+    "core-js": "^3.8.3",
+    "postcss": "^8.4.36",
+    "vite": "^5.1.6",
+    "vue": "^3.4.21",
+    "vue-next": "0.0.1",
+    "vue-router": "^4.0.13",
+    "yarn": "^1.22.22"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.12.16",
+    "@babel/eslint-parser": "^7.12.16",
+    "@vue/cli-plugin-babel": "~5.0.0",
+    "@vue/cli-plugin-eslint": "~5.0.0",
+    "@vue/cli-service": "~5.0.0",
+    "eslint": "^7.32.0",
+    "eslint-plugin-vue": "^8.0.3"
+  },
+  "eslintConfig": {
+    "root": true,
+    "env": {
+      "node": true
+    },
+    "extends": [
+      "plugin:vue/vue3-essential",
+      "eslint:recommended"
+    ],
+    "parserOptions": {
+      "parser": "@babel/eslint-parser"
+    },
+    "rules": {}
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ]
+}
+```
+
+### Contribución
+
+¡Agradecemos tu interés en contribuir al proyecto! Si deseas colaborar, por favor sigue estas [instrucciones de contribución](link-a-instrucciones-de-contribución).
+
+---
+
